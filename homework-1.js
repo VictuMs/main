@@ -75,7 +75,7 @@ function printSteps(height) {
 
 
 // ================= ГЛАВНОЕ МЕНЮ =================
-console.log("выберите задачу:");
+console.log("Выберите задачу:");
 console.log("1 - билетная касса");
 console.log("2 - доставка заказа");
 console.log("3 - лестница");
@@ -84,7 +84,7 @@ rl.question("Ваш выбор: ", (choice) => {
     const task = choice.trim();
 
     if (task === "1") {
-        rl.question("Категория билета\n1 - 300 рублей,\n2 - 500 рублей,\n3 - 900 рублей\nВаш выбор: ", (catInput) => {
+        rl.question("Категория билета: ", (catInput) => {
             rl.question("Бюджет: ", (budgetInput) => {
                 printTicketResult(Number(catInput), Number(budgetInput));
                 rl.close();
