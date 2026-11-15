@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Конструктор посещения события</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="event-title"></h1>
+        
+        <p class="event-date-place">
+            <span id="event-date"></span>, <span id="event-place"></span>
+        </p>
+        
+        <p id="event-description"></p>
+
+        <button id="show-program">Показать программу</button>
+        <div id="program" class="hidden-block" hidden></div>
+
+        <form id="service-form">
+            <h2>Выберите услуги:</h2>
+            <div id="services-list">
+            </div>
+            <button type="submit">Рассчитать</button>
+        </form>
+
+        <p id="choice-error" class="error-msg" hidden>Выберите хотя бы одну услугу.</p>
+        <p id="data-error" class="error-msg" hidden>Ошибка данных.</p>
+
+        <div id="result" class="hidden-block" hidden>
+            <h2>Итог:</h2>
+            <p id="report-text"></p>
+            <p id="report-json" class="json-display"></p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
