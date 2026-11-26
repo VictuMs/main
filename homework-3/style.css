@@ -1,0 +1,25 @@
+body {
+  background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.summary-card {
+  background-color: #ffffff;
+  padding: 15px;
+  border: 1px solid #d0d7de;
+  margin-bottom: 10px;
+}
+
+.result-item {
+  background-color: #eef4ff;
+  padding: 10px;
+  border: 1px solid #cce0ff;
+  margin-bottom: 8px;
+  list-style-type: none;
+}
+
+.result-name {
+  font-weight: bold;
+  margin-right: 10px;
+}
