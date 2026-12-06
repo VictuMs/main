@@ -1,0 +1,13 @@
+{
+  "name": "homework-4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "Shelkov",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}
